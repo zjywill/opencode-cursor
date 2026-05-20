@@ -1,7 +1,7 @@
 {
-  "name": "@rama_nigg/open-cursor",
-  "version": "2.4.5",
-  "description": "No prompt limits. No broken streams. Full thinking + tool support. Your Cursor subscription, properly integrated.",
+  "name": "cursor-acp-server",
+  "version": "0.1.0",
+  "description": "Standalone OpenAI-compatible HTTP proxy for cursor-agent. Fork of @rama_nigg/open-cursor that adds a cursor-acp-server binary so any OpenAI SDK / IDE can target a Cursor subscription without the opencode plugin runtime.",
   "type": "module",
   "main": "dist/plugin-entry.js",
   "module": "src/plugin-entry.ts",
@@ -53,26 +53,25 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.8.0"
   },
-  "peerDependencies": {
-    "@opencode-ai/sdk": "^1.0.0",
-    "bun-types": "^1.1.0"
-  },
-  "license": "ISC",
+  "license": "BSD-3-Clause",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nomadcxx/opencode-cursor.git"
+    "url": "git+https://github.com/zjywill/opencode-cursor.git"
   },
-  "homepage": "https://github.com/Nomadcxx/opencode-cursor#readme",
+  "homepage": "https://github.com/zjywill/opencode-cursor#readme",
   "bugs": {
-    "url": "https://github.com/Nomadcxx/opencode-cursor/issues"
+    "url": "https://github.com/zjywill/opencode-cursor/issues"
   },
   "keywords": [
-    "opencode",
     "cursor",
+    "cursor-agent",
+    "openai-compatible",
+    "proxy",
     "ai",
-    "streaming",
-    "plugin",
-    "cursor-agent"
+    "opencode"
   ],
-  "author": "Nomadcxx"
+  "author": "zjywill",
+  "contributors": [
+    "Nomadcxx (https://github.com/Nomadcxx/opencode-cursor)"
+  ]
 }
