@@ -16,6 +16,8 @@
     "check:pricing": "bun run scripts/check-cursor-pricing-coverage.ts",
     "check:pricing:fixture": "bun run scripts/check-cursor-pricing-coverage.ts --models-file tests/fixtures/cursor-pricing-models.txt --skip-doc-fetch",
     "discover": "bun run src/cli/discover.ts",
+    "server": "bun run src/cli/server.ts",
+    "server:dev": "bun --hot src/cli/server.ts",
     "prepublishOnly": "bun run build"
   },
   "bin": {
